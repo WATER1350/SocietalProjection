@@ -76,13 +76,3 @@ Potential challenges: loss of meaning, social stratification (AI billionaires vs
 A sustained 5–18% monthly AI capability growth will make 2026–2036 one of the most dramatic transformation periods in human history. **Citrini’s warning is extremely timely** — AI success may cause a short-term “bear market” in the economy, but in the long run it is very likely to be the greatest leap in human civilization. The decisive factor is whether we start designing “human-AI symbiosis” rules **now**, rather than passively enduring the change.
 
 This projection is based on February 2026 public data (METR, Epoch AI, CBO, Wharton, Citrini Research) and remains open-ended — new variables will appear every 6 months.
-
----
-
-**Next steps you can request**  
-- More detailed year-by-year or industry-specific projections  
-- Singapore/US differentiated versions  
-- Policy recommendation checklist  
-- Convert this into a slide deck / table format  
-
-Feel free to ask — I can refine or expand instantly!
